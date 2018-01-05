@@ -21,7 +21,7 @@ Chaque joueur créé possède un numéro unique qui permet de l'identifier.
 
 Dans la gestion des tournois, vous pourrez voir les tournois en cours ou terminé et aussi créer un nouveau tournoi. Une fois un tournoi créé, vous pouvez l'afficher pour le gérer. 
 
-Un tournoi passe par 4 phases : la configuration, l'inscription des joueurs, le déroulement du tournoi, la clôture.
+Un tournoi passe par 5 phases : la configuration, l'inscription des joueurs, le déroulement du tournoi, les résultats, la clôture.
 
 ### Configuration
 
@@ -39,4 +39,26 @@ Dans la première phase, vous devez configurer les informations du tournoi : son
 Une fois le tournoi configuré, et notamment le nombre de joueurs par équipe, vous pouvez commencé les inscriptions des équipes au tournoi. Pour chaque équipe inscrite, vous devez renseigner les joueurs et optionnellement un nom d'équipe (sinon le nom du premier joueur, considéré en quelques sorte comme capitaine, sera utilisé)
 
 Une équipe peut être marquée comme inactive, auquel cas elle apparaît comme inscrite au tournoi mais ne participera plus à aucun match. Cela peut-être utile lorsqu'une équipe souhaite abandonner le tournoi en cours.
+
+### Déroulement du tournoi
+
+Une fois les joueurs inscrits, vous pouvez démarrer votre première ronde. Les équipes seront assignés deux à deux pour s'affronter sur un emplacement donné.
+
+Avant de pouvoir démarrer une nouvelle ronde, il vous faudra renseigner le résultat de chaque affrontement qui se compose du nombre de victoires, d'égalités et de défaites qui ont eu lieu lors du match. Par exemple, si une ronde se déroule en deux parties gagnantes, vous pouvez avoir 2 victoires & 1 défaite à saisir. Une fois tous les résultats saisis, vous pouvez démarrer une nouvelle ronde. Les nouveaux affrontements prendront en compte les résultats de la ronde précédente en accord avec le mode d'appariement du tournoi.
+
+### Classement final
+
+A la fin de chaque ronde, le classement des joueurs est recalculé. En fonction du mode d'appariement, le classement est calculé différemment.
+
+Pour les tournois à élimination, le classement est effectué en fonction de la progression de l'équipe : le gagnant est celui qui est arrivé au bout du tournoi sans avoir été éliminé.
+
+Pour les autres tournois, comme en rondes suisse, le classement est effectué suivant la formule de [Kashdan](https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9partage#Syst%C3%A8me_Kashdan) qui consiste à donner à chaque équipe 3 points pour chaque ronde gagnée, 1 points en cas d'égalité et 0 en cas de défaite. 
+
+Dans ce dernier système, en cas d'égalité de points, il existe ensuite 4 formules de départage secondaires
+* D1: Une variante de la formule de [Solkoff](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Solkoff) qui consiste à mesurer la performance des adversaires que l'équipe à affronter
+* D2: Il s'agit ici de mesurer la performance des adversaires des adversaires, c'est-à-dire à un niveau plus loin que D1
+* D3: Le moment où l'équipe a perdu. Plus l'équipe perd tard dans le tournoi, plus elle sera avantagée
+* D4: Basé sur la formule de [Coons](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Coons), une variante de la formule de Solkoff utilisé en D1  
+
+ 
 
