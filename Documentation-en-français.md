@@ -59,7 +59,7 @@ Pour les autres tournois, comme en rondes suisse, le classement est effectué su
 Dans ce dernier système, en cas d'égalité de points, il existe ensuite 4 formules de départage secondaires
 * D1: Une variante de la formule de [Solkoff](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Solkoff) qui consiste à mesurer la performance des adversaires que l'équipe a affronté
 * D2: Il s'agit ici de mesurer la performance des adversaires des adversaires, c'est-à-dire à un niveau plus loin que D1
-* D3: Le moment où l'équipe a perdu. Plus l'équipe perd tard dans le tournoi, plus elle sera avantagée
+* D3: Basé sur le moment où l'équipe a perdu. Plus l'équipe perd des rondes tard dans le tournoi, plus elle sera avantagée
 * D4: Basé sur la formule de [Coons](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Coons), une variante de la formule de Solkoff utilisé en D1  
 
 ### Suite du tournoi
