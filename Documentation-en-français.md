@@ -3,6 +3,8 @@
 
 ToWER est un logiciel de gestion de tournoi qui vous permet de gérer un tournoi facilement en vous proposant plusieurs modes d'appariement et en calculant pour vous les résultats du tournoi. Il a été conçu pour être adapté à tout type de tournoi : de jeux de société, de sport, etc.
 
+![Homepage](https://github.com/u2032/ToWER/blob/master/docs/screenshots/tower_homepage.png)
+
 ## Installation
 
 Pour installer le logiciel, rien de plus facile : il vous suffit d'executer l'installeur fournit après chaque nouvelle version du logiciel sur la page : https://github.com/u2032/ToWER/releases
@@ -60,5 +62,7 @@ Dans ce dernier système, en cas d'égalité de points, il existe ensuite 4 form
 * D3: Le moment où l'équipe a perdu. Plus l'équipe perd tard dans le tournoi, plus elle sera avantagée
 * D4: Basé sur la formule de [Coons](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Coons), une variante de la formule de Solkoff utilisé en D1  
 
- 
+### Suite du tournoi
+
+Une fois le tournoi clôturé, il est possible d'enchaîner sur un nouveau tournoi généré à partir des résultats du tournoi qui vient d'être clôturé. Par exemple, si le tournoi était en rondes suisse, il est possible de démarrer un tournoi en élimination directe dans lequel seront inscrits les X premiers équipes les mieux classés et ainsi jouer une phase finale. Pour cette suite, tout se passe comme un tournoi classique, si ce n'est que la première ronde est générée automatiquement en fonction des résultats obtenus précédemment. 
 
