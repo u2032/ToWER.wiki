@@ -35,6 +35,9 @@ Dans la première phase, vous devez configurer les informations du tournoi : son
 * Le mode d'appariement : 
   * [Rondes Suisse](https://fr.wikipedia.org/wiki/Syst%C3%A8me_suisse)
   * [Elimination directe](https://fr.wikipedia.org/wiki/Tournoi_%C3%A0_%C3%A9limination_directe)
+* Le mode de saisie des scores de chaque match :
+  * Par nombre de victoires/égalités/défaites
+  * Par points de classement directement
 
 ### Inscription des joueurs
 
@@ -54,9 +57,9 @@ A la fin de chaque ronde, le classement des joueurs est recalculé. En fonction 
 
 Pour les tournois à élimination, le classement est effectué en fonction de la progression de l'équipe : le gagnant est celui qui est arrivé au bout du tournoi sans avoir été éliminé.
 
-Pour les autres tournois, comme en rondes suisse, le classement est effectué suivant la formule de [Kashdan](https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9partage#Syst%C3%A8me_Kashdan) qui consiste à donner à chaque équipe 3 points pour chaque ronde gagnée, 1 points en cas d'égalité et 0 en cas de défaite. 
+Pour les autres tournois, comme en rondes suisse, le classement est effectué en fonction des points de classement obtenus par chaque équipe. Si la saisie des scores s'est faite en points de classement directement, ces valeurs seront utilisées. Si la saisie des scores s'est faite en nombre de victoires, les points de classement seront calculés en suivant la formule de [Kashdan](https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9partage#Syst%C3%A8me_Kashdan) qui consiste à donner à chaque équipe 3 points pour chaque ronde gagnée, 1 points en cas d'égalité et 0 en cas de défaite. 
 
-Dans ce dernier système, en cas d'égalité de points, il existe ensuite 4 formules de départage secondaires
+En cas d'égalité de points, il existe ensuite 4 formules de départage secondaires
 * D1: Une variante de la formule de [Solkoff](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Solkoff) qui consiste à mesurer la performance des adversaires que l'équipe a affronté. Une valeur de +2 ici signifie que les adversaires ont globalement 2 victoires de plus que de défaites.
 * D2: Il s'agit ici de mesurer la performance des adversaires des adversaires, c'est-à-dire à un niveau plus loin que D1
 * D3: Basé sur le moment où l'équipe a perdu. Plus l'équipe perd des rondes tard dans le tournoi, plus elle sera avantagée
