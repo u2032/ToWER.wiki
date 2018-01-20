@@ -57,7 +57,7 @@ Pour les tournois à élimination, le classement est effectué en fonction de la
 Pour les autres tournois, comme en rondes suisse, le classement est effectué suivant la formule de [Kashdan](https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9partage#Syst%C3%A8me_Kashdan) qui consiste à donner à chaque équipe 3 points pour chaque ronde gagnée, 1 points en cas d'égalité et 0 en cas de défaite. 
 
 Dans ce dernier système, en cas d'égalité de points, il existe ensuite 4 formules de départage secondaires
-* D1: Une variante de la formule de [Solkoff](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Solkoff) qui consiste à mesurer la performance des adversaires que l'équipe a affronté
+* D1: Une variante de la formule de [Solkoff](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Solkoff) qui consiste à mesurer la performance des adversaires que l'équipe a affronté. Une valeur de +2 ici signifie que les adversaires ont globalement 2 victoires de plus que de défaites.
 * D2: Il s'agit ici de mesurer la performance des adversaires des adversaires, c'est-à-dire à un niveau plus loin que D1
 * D3: Basé sur le moment où l'équipe a perdu. Plus l'équipe perd des rondes tard dans le tournoi, plus elle sera avantagée
 * D4: Basé sur la formule de [Coons](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Coons), une variante de la formule de Solkoff utilisé en D1  
