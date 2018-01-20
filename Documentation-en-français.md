@@ -49,7 +49,7 @@ Une équipe peut être marquée comme inactive, auquel cas elle apparaît comme 
 
 Une fois les joueurs inscrits, vous pouvez démarrer votre première ronde. Les équipes seront assignés deux à deux pour s'affronter sur un emplacement donné.
 
-Avant de pouvoir démarrer une nouvelle ronde, il vous faudra renseigner le résultat de chaque affrontement qui se compose du nombre de victoires, d'égalités et de défaites qui ont eu lieu lors du match. Par exemple, si une ronde se déroule en deux parties gagnantes, vous pouvez avoir 2 victoires & 1 défaite à saisir. Une fois tous les résultats saisis, vous pouvez démarrer une nouvelle ronde. Les nouveaux affrontements prendront en compte les résultats de la ronde précédente en accord avec le mode d'appariement du tournoi.
+Avant de pouvoir démarrer une nouvelle ronde, il vous faudra renseigner le résultat de chaque affrontement qui se compose du nombre de victoires, d'égalités et de défaites qui ont eu lieu lors du match (ou directement le nombre de points gagnés en fonction du mode choisi). Par exemple, si une ronde se déroule en deux parties gagnantes, vous pouvez avoir 2 victoires & 1 défaite à saisir. Une fois tous les résultats saisis, vous pouvez démarrer une nouvelle ronde. Les nouveaux affrontements prendront en compte les résultats de la ronde précédente en accord avec le mode d'appariement du tournoi.
 
 ### Classement final
 
