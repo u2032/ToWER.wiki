@@ -1,3 +1,20 @@
 Cette page décrit quelques fonctionnalités annexes ou avancés.
 
 # Appariement manuel
+
+Lorsqu'une nouvelle ronde est créée, ToWER se charge de faire l'appariement en respectant la configuration du tournoi et en évitant au maximum de modifier la position attribuée des matchs.
+
+Toutefois, il est possible pour l'utilisateur de modifier manuellement cet appariement. Il s'agit d'une option considérée comme une utilisation avancée car cela permet de briser les règles du tournoi que ToWER s'était efforcé de respecter. 
+
+Par ailleurs, dans certains cas, la suite du tournoi est compromis. Par exemple, en tournoi en élimination directe où les règles d'appariement sont strictes et forme une arborescence bien définie, modifier l'appariement revient à manipuler et modifier l'issue du tournoi complet.
+
+L'interface d'appariement manuel est séparé en deux partie. Sur la gauche: la liste des matchs de la ronde, sur la droite: la liste des équipes actives qui ne sont dans aucun match de la ronde.
+
+Vous pouvez sélectionner un ou plusieurs matchs et les annuler en cliquant sur le bouton correspondant. Les équipes des matchs ainsi annulés sont immédiatement ajoutées à la liste des équipes disponibles.
+
+Vous pouvez sélectionner une ou plusieurs équipes et les appareiller ensemble. Si vous sélectionner plus de deux équipes, les équipes seront appareillées deux à deux de manière aléatoire. De la même façon, vous pouvez appareiller des équipes contre un BYE (avec points de victoire pour l'équipe). 
+
+Les équipes qui restent sans être mis dans un match ne participeront pas à la ronde.
+
+![Manual pairing](https://github.com/u2032/ToWER/blob/master/docs/screenshots/tower_manual_pairing.png)
+
