@@ -1,7 +1,7 @@
 Welcome to the ToWER wiki!
 
 <p align="right">
-Navigate here =&gt;
+Navigate here &#129154;
 </p>
 
 <p align="center"> 
