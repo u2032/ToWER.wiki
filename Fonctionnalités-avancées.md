@@ -18,3 +18,10 @@ Les équipes qui restent sans être mis dans un match ne participeront pas à la
 
 ![Manual pairing](https://github.com/u2032/ToWER/blob/master/docs/screenshots/tower_manual_pairing.png)
 
+# Écran Radiateur d'information
+
+Vous pouvez ouvrir un (ou plusieurs) écrans d'information pour le tournoi.
+
+Ces écrans peuvent être mis par exemple sur des écrans en mode plein écran à destination des joueurs présents dans la salle. Une fois ouvert, cet écran se met automatiquement à jour en fonction du statut du tournoi et de la ronde en cours.
+
+![Radiateur d'information](https://github.com/u2032/ToWER/blob/master/docs/screenshots/tower_radiator.png)
