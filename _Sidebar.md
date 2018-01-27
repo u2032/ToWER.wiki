@@ -2,4 +2,4 @@
  * [Documentation](https://github.com/u2032/ToWER/wiki/Documentation-in-english)
  
 **Français**
- * [Documentation](https://github.com/u2032/ToWER/wiki/Documentation-en-français)
+ * [Manuel d'installation](https://github.com/u2032/ToWER/wiki/Manuel-d'utilisation)
