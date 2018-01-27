@@ -9,7 +9,10 @@ ToWER est un logiciel de gestion de tournoi qui vous permet de gérer un tournoi
 
 Pour installer le logiciel, rien de plus facile : il vous suffit d'executer l'installeur fournit après chaque nouvelle version du logiciel sur la page : https://github.com/u2032/ToWER/releases
 
-L'installeur est disponible pour Windows, MacOS, et Linux. 
+L'installeur est disponible pour Windows (.exe), MacOS (.pkg), et Linux (.deb).
+Ces installeurs installent automatiquement le logiciel sur le système.
+
+Vous pouvez aussi télécharger une archive dit "standalone". Il vous suffit alors de décompresser l'archive dans le répertoire de votre choix. Cette option est surtout utile si vous souhaitez avoir le logiciel sur un disque amovible, tel qu'une clef USB.
 
 ## Gestion des joueurs
 
