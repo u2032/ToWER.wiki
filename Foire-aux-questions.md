@@ -1,0 +1,1 @@
+## Lorsque je lance l'application, elle se lance et se coupe immédiatement
