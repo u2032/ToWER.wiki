@@ -10,7 +10,7 @@ Si ce n'est pas le cas, il est possible que le port 7451 de votre ordinateur soi
 
 ### J'ai une suggestion !
 
-Vous pouvez soit [uuvrir un ticket](https://github.com/u2032/ToWER/issues) sur ce projet en décrivant ce que vous souhaiteriez avec le plus de précision possible et surtout ce que cela résoudrait comme problématique.
+Vous pouvez soit [ouvrir un ticket](https://github.com/u2032/ToWER/issues) sur ce projet en décrivant ce que vous souhaiteriez avec le plus de précision possible et surtout ce que cela résoudrait comme problématique.
 
 Vous pouvez également directement [venir en discuter sur notre slack](https://tower-app-slack-invite.herokuapp.com/).
 
