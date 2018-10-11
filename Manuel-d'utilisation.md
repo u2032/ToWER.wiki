@@ -37,7 +37,9 @@ Dans la première phase, vous devez configurer les informations du tournoi : son
 * La durée des rondes : durée des matchs en minutes à chaque ronde
 * Le mode d'appariement : 
   * [Rondes Suisse](https://fr.wikipedia.org/wiki/Syst%C3%A8me_suisse)
-  * [Elimination directe](https://fr.wikipedia.org/wiki/Tournoi_%C3%A0_%C3%A9limination_directe)
+  * [Élimination directe](https://fr.wikipedia.org/wiki/Tournoi_%C3%A0_%C3%A9limination_directe)
+  * [Double Élimination](https://fr.wikipedia.org/wiki/Tournoi_%C3%A0_double_%C3%A9limination)
+  * [Tournoi toutes rondes](https://fr.wikipedia.org/wiki/Tournoi_toutes_rondes)
 * Le mode de saisie des scores de chaque match :
   * Par nombre de victoires/égalités/défaites
   * Par points de classement directement
