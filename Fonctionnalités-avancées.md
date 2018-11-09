@@ -1,5 +1,10 @@
 Cette page décrit quelques fonctionnalités annexes ou avancés.
 
+# Raccourcis clavier
+
+* Touche "**A**" : Cette touche permet de déclencher l'action la plus courante et pertinente en fonction de la vue en cours. Par exemple sur la vue d'une ronde elle permet d'ouvrir la fenêtre de dialogue permettant la saisie d'un score alors que sur la vue d'inscription des joueurs elle ouvre la fenêtre de saisie des informations du joueur à inscrire.
+* Touche "**ESC**" : Cette touche permet de fermer les fenêtres de dialogue ouvertes  
+
 # Appariement manuel
 
 Lorsqu'une nouvelle ronde est créée, ToWER se charge de faire l'appariement en respectant la configuration du tournoi et en évitant au maximum de modifier la position attribuée des matchs.
