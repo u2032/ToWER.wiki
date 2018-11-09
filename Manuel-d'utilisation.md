@@ -43,6 +43,7 @@ Dans la première phase, vous devez configurer les informations du tournoi : son
 * Le mode de saisie des scores de chaque match :
   * Par nombre de victoires/égalités/défaites
   * Par points de classement directement
+* Le mode "double score" (c'est-à-dire que pour chaque match il y a deux résulats ou nombre de points à attribuer)
 
 ### Inscription des joueurs
 
@@ -69,6 +70,8 @@ En cas d'égalité de points, il existe ensuite 4 formules de départage seconda
 * D2: Il s'agit ici de mesurer la performance des adversaires des adversaires, c'est-à-dire à un niveau plus loin que D1
 * D3: Basé sur le moment où l'équipe a perdu. Plus l'équipe perd des rondes tard dans le tournoi, plus elle sera avantagée
 * D4: Basé sur la formule de [Coons](https://fr.wikipedia.org/wiki/Système_de_départage#Syst%C3%A8me_Coons), une variante de la formule de Solkoff utilisé en D1  
+
+_Note: En mode "double score par match", le premier départage correspond à la somme des points du second score et le D4 basé sur la formule de Coons n'est pas utilisé._
 
 ### Suite du tournoi
 
